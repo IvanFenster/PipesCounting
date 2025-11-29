@@ -87,3 +87,5 @@ Project developed by Team 42:
 - Konstantin Spirin
 - Ignat Sukhanovskii
 - Andrey Bushin
+
+Article on how we have built the app: https://medium.com/@ivanfenster/developing-pipes-counting-how-to-build-an-offline-ai-tool-for-metalurgy-3b5d6df46007
