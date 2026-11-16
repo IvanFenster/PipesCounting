@@ -78,7 +78,8 @@ Notes:
 * You can retrain the model with `yolo_training.ipynb` and save your own weights.
 
 ---
-
+## Dataset
+Dataset used for learning: https://universe.roboflow.com/ignat/pipescounting_dataset-t7yey
 ## Team
 
 Project developed by Team 42:
